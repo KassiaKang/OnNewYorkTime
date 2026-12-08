@@ -129,14 +129,19 @@ document.querySelector('.stage').addEventListener('click', (e) => {
 {
     const THRESHOLD = 40;   // 이만큼 스크롤이 모이면 한 장 넘김
     const COOLDOWN = 1100;  // 넘긴 뒤 다음 스크롤을 받기까지 (ms)
-    let acc = 0, locked = false, idle = null;
+    let acc = 0, locked = false, idle = null, s1Block = 0;   // s1Block: Station 1에서 마지막으로 막은 스크롤 시각
 
     window.addEventListener('wheel', (e) => {
         const d = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
 
         // Station 1 첫 화면에서 DELAYED가 깜빡이는 동안은 스크롤로 안 넘어감 (본문이 나타나면 넘어감)
         const s1 = document.querySelector('#station-1');
-        if (!document.body.classList.contains('intro-open') && station === 0 && s1?.classList.contains('intro')) return;
+        // 본문이 나온 뒤에도, DELAYED 동안 굴리던 스크롤(관성 포함)이 계속 이어지면 막음 → 스크롤을 한 번 멈췄다가 다시 굴려야 넘어감
+        const now = performance.now();
+        if (!document.body.classList.contains('intro-open') && station === 0) {
+            if (s1?.classList.contains('intro')) { s1Block = now; acc = 0; return; }
+            if (now - s1Block < 700) { s1Block = now; acc = 0; return; }
+        }
 
 
         // The Race · 전광판 장면: 스크롤한 만큼 장면이 진행됨 (js/chapters.js). 장면 끝에 닿으면 아래로 내려가 다음/이전 정거장
