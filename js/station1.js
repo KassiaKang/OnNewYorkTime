@@ -26,8 +26,8 @@
         const BAR_COLS = 11;               // 막대 한 줄에 점 몇 개
         const BAR_GAP = 10.5, BAR_R = 4;   // 막대 점 간격 · 크기
         const BAR_SPACING = 225;           // 막대 중심 사이 간격
-        const BASE_Y = 648;                // 막대 바닥선
-        const LABEL_Y = 693;               // 라벨 위치
+        const BASE_Y = 628;                // 막대 바닥선 (출처 글 자리 때문에 20 올림, 원래 648)
+        const LABEL_Y = 673;               // 라벨 위치 (원래 693)
         const RANK_OFFSET = 28;            // 막대 꼭대기와 순위 숫자 사이 간격
         const RANK_GAP = 6.2, RANK_R = 2.4; // 순위 숫자 점 간격 · 크기
 

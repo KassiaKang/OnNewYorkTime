@@ -1136,3 +1136,5 @@ body.finale .finale-led .led-title { animation: finale-blink .7s steps(1) 1.5s i
 }
 .ridership-step .station-source { opacity: 0; transition: opacity .7s ease-out .35s; }
 .ridership-step.is-active .station-source { opacity: 1; }
+#station-1.intro .station-source { opacity: 0; transition: none; }   /* DELAYED 동안 본문처럼 숨김 */
+#station-1 .station-source { transition: opacity .6s ease; }
