@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 434 367">
+  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6 {
+        fill: none;
+      }
+
+      .st7 {
+        mask: url(#mask);
+      }
+
+      .st8 {
+        fill: #2d241b;
+      }
+
+      .st1 {
+        stroke-width: 2px;
+      }
+
+      .st1, .st4 {
+        stroke: #000;
+      }
+
+      .st9 {
+        mix-blend-mode: multiply;
+        opacity: .35;
+      }
+
+      .st2 {
+        stroke: #edca83;
+      }
+
+      .st2, .st3, .st4, .st5, .st10, .st6 {
+        stroke-miterlimit: 10;
+      }
+
+      .st2, .st3, .st5, .st10, .st6 {
+        stroke-width: .75px;
+      }
+
+      .st11 {
+        isolation: isolate;
+      }
+
+      .st12 {
+        mask: url(#mask-2);
+      }
+
+      .st13 {
+        mask: url(#mask-1);
+      }
+
+      .st14 {
+        fill: #fff;
+      }
+
+      .st3 {
+        stroke: #e0af86;
+      }
+
+      .st15 {
+        fill: #e0af86;
+      }
+
+      .st16, .st10 {
+        fill: #e7bf9c;
+      }
+
+      .st17 {
+        fill: #6595d0;
+      }
+
+      .st5, .st10 {
+        stroke: #2d241b;
+      }
+
+      .st18 {
+        fill: #edca83;
+      }
+
+      .st6 {
+        stroke: #42210b;
+      }
+
+      .st19 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="st0" width="434" height="367"/>
+    </clipPath>
+    <mask id="mask" x="155.65" y="145.98" width="126.07" height="72.82" maskUnits="userSpaceOnUse">
+      <g id="mask0_202_4174">
+        <g id="Group_4">
+          <g id="Group_5">
+            <rect id="Rectangle" class="st0" x="155.65" y="145.98" width="126.07" height="72.82"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+    <mask id="mask-1" x="119.78" y="-2.92" width="182.58" height="182.59" maskUnits="userSpaceOnUse">
+      <g id="mask1_202_4174">
+        <g id="Group_10">
+          <g id="Group_11">
+            <rect id="Rectangle_2" class="st0" x="119.78" y="-2.92" width="182.58" height="182.59"/>
+          </g>
+        </g>
+      </g>
+    </mask>
+    <mask id="mask-2" x="-1" y="198.35" width="436" height="169.65" maskUnits="userSpaceOnUse">
+      <g id="stroke0_202_4174">
+        <path class="st14" d="M103.13,199.35h227.74c56.92,0,103.13,46.21,103.13,103.13v64.52H0v-64.52C0,245.56,46.21,199.35,103.13,199.35Z"/>
+      </g>
+    </mask>
+  </defs>
+  <g class="st11">
+    <g id="Layer_1">
+      <g class="st19">
+        <g id="Frame">
+          <g id="Group">
+            <g id="Layer_11" data-name="Layer_1">
+              <g id="Group_2">
+                <g id="Group_3">
+                  <path id="Vector" class="st16" d="M278.99,148.92h-120.76v67.03h120.76V148.92Z"/>
+                  <path id="Vector_2" class="st5" d="M158.23,148.92h120.76v67.03h-120.76V148.92Z"/>
+                </g>
+                <g id="Mask_group">
+                  <g class="st7">
+                    <g id="Group_6">
+                      <g id="Group_7" class="st9">
+                        <path id="Vector_3" class="st18" d="M278.99,148.92h-120.76v67.03h120.76V148.92Z"/>
+                        <path id="Vector_4" class="st2" d="M158.23,148.92h120.76v67.03h-120.76V148.92Z"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <path id="Vector_5" class="st10" d="M127.93,112.88h-13.97c-10.25,0-18.58-8.32-18.58-18.58v-6.21c0-10.25,8.33-18.57,18.58-18.57h13.97V112.88Z"/>
+              <path id="Vector_6" class="st10" d="M293.91,69.52h13.98c10.25,0,18.57,8.32,18.57,18.57v6.21c0,10.25-8.32,18.58-18.57,18.58h-13.98V69.52Z"/>
+              <g id="Group_8">
+                <g id="Group_9">
+                  <path id="Vector_7" class="st16" d="M198.33,176.23h25.18c41.59,0,75.31-33.72,75.31-75.32V31.31c0-17.07-13.83-30.9-30.9-30.9h-114c-17.07,0-30.9,13.83-30.9,30.9v69.6C123.02,142.51,156.74,176.23,198.33,176.23Z"/>
+                  <path id="Vector_8" class="st5" d="M198.33,176.23h25.18c41.59,0,75.31-33.72,75.31-75.32V31.31c0-17.07-13.83-30.9-30.9-30.9h-114c-17.07,0-30.9,13.83-30.9,30.9v69.6C123.02,142.51,156.74,176.23,198.33,176.23Z"/>
+                </g>
+                <g id="Mask_group_x5F_2">
+                  <g class="st13">
+                    <g id="Group_12">
+                      <g id="Group_13" class="st9">
+                        <path id="Vector_9" class="st15" d="M198.33,176.23h25.18c41.59,0,75.31-33.72,75.31-75.32V31.31c0-17.07-13.83-30.9-30.9-30.9h-114c-17.07,0-30.9,13.83-30.9,30.9v69.6C123.02,142.51,156.74,176.23,198.33,176.23Z"/>
+                        <path id="Vector_10" class="st3" d="M198.33,176.23h25.18c41.59,0,75.31-33.72,75.31-75.32V31.31c0-17.07-13.83-30.9-30.9-30.9h-114c-17.07,0-30.9,13.83-30.9,30.9v69.6C123.02,142.51,156.74,176.23,198.33,176.23Z"/>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <path id="Vector_11" class="st8" d="M123.02,71.75h13.16v-17.95h41.19c19.26,0,20.67-25.61,20.67-37.02v-.67h10.71c0,11.41-1.52,37.03,20.66,37.03h51.28v18.61h18.13V29.66s-.59-29.25-29.24-29.25h-117.32s-29.24,1.58-29.24,29.25V71.75Z"/>
+              <g id="Vector_12">
+                <path class="st17" d="M103.13,199.35h227.74c56.92,0,103.13,46.21,103.13,103.13v64.52H0v-64.52C0,245.56,46.21,199.35,103.13,199.35Z"/>
+                <g class="st12">
+                  <path class="st1" d="M103.13,199.35h227.74c56.92,0,103.13,46.21,103.13,103.13v64.52H0v-64.52C0,245.56,46.21,199.35,103.13,199.35Z"/>
+                </g>
+              </g>
+              <path id="Vector_13" class="st6" d="M123.02,91.2h-14.73"/>
+              <path id="Vector_14" class="st6" d="M314.09,91.2h-15.27"/>
+              <path id="Vector_16" class="st5" d="M340.22,298.28v68.72"/>
+              <path id="Vector_17" class="st5" d="M78.95,289.92v77.08"/>
+              <path id="Vector_18" class="st5" d="M278.99,199.35l-9.44,50.11-55.68-50.11-51.32,50.11-4.32-50.11"/>
+              <path id="Vector_19" class="st8" d="M229.65,89c3.05,0,5.52-3.99,5.52-8.91s-2.47-8.92-5.52-8.92-5.52,3.99-5.52,8.92S226.6,89,229.65,89Z"/>
+              <path id="Vector_20" class="st8" d="M176.1,88.56c3.05,0,5.52-3.99,5.52-8.92s-2.47-8.91-5.52-8.91-5.52,3.99-5.52,8.91S173.05,88.56,176.1,88.56Z"/>
+              <path id="Vector_21" class="st4" d="M199.83,89.4s-19.67,4.56.39,16.57"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

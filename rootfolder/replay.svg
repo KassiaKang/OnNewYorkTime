@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="106" viewBox="0 0 106 106">
+  <!-- 다시 보기 버튼: arrow.png와 같은 주황 원 + 흰 회전 화살표 (반시계 방향) -->
+  <circle cx="53" cy="53" r="52" fill="#F96F3A" stroke="#32160C" stroke-width="1.2"/>
+  <g transform="translate(53 53) scale(1.25) translate(-51 -49.5)">
+    <!-- 왼쪽(9시)에서 시작해 아래 → 오른쪽 → 위로 도는 굵은 고리 -->
+    <path d="M 33 53 A 20 20 0 1 0 39.62 38.14" fill="none" stroke="#fff" stroke-width="9"/>
+    <!-- 화살 머리: 고리 끝에서 왼쪽 아래를 가리킴 -->
+    <polygon points="29.24,45.22 34.07,25.97 48.98,47.27" fill="#fff"/>
+  </g>
+</svg>
