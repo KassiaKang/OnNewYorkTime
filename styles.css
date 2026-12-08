@@ -1119,3 +1119,20 @@ body.finale .finale-led .led-title { animation: finale-blink .7s steps(1) 1.5s i
 .story-hint .hint-mouse { width: .95em; height: 1.45em; border-width: .12em; border-radius: .55em; }
 .story-hint .hint-mouse::after { top: .2em; width: .13em; height: .28em; margin-left: -.065em; }
 .story-hint img { width: 1.7em; height: 1.7em; display: block; }
+
+/* 출처 글: The Race · 전광판 장면의 출처와 같은 글꼴 · 크기 · 색 (창문 오른쪽 아래) */
+.station-source {
+    position: absolute;
+    right: 11.2%;
+    bottom: 1.6%;
+    max-width: 52%;
+    text-align: right;
+    font-family: "Manrope", sans-serif;
+    font-size: .99cqw;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #4A433E;
+    text-wrap: pretty;
+}
+.ridership-step .station-source { opacity: 0; transition: opacity .7s ease-out .35s; }
+.ridership-step.is-active .station-source { opacity: 1; }

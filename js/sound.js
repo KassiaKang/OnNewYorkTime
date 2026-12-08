@@ -6,7 +6,7 @@
 // 실제 녹음 파일로 바꾸고 싶으면: rootfolder/sound/door.mp3 를 넣고 아래 FILE 을 켜기
 // =====================================================
 {
-    const FILE = null;            // 예: 'rootfolder/sound/door.mp3' (넣으면 합성음 대신 이 파일 재생)
+    const FILE = 'rootfolder/sound/stand_clear.m4a';   // START 누르면: "Stand clear of the closing doors, please" 녹음 (원래 띵동 + 합성 문소리 대신)
     const FILE_DEPART = null;     // 예: 'rootfolder/sound/depart.mp3' (출발 소리 파일)
     const CHIME_FILE = 'rootfolder/sound/door_chime.mp3';   // 문 닫힐 때 띵동띵동 (실제 녹음에서 잘라냄)
     const CHIME_VOL = 0.8;
