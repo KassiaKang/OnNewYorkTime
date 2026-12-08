@@ -7,20 +7,20 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Doto:wght@400..900&family=Inter:wght@500;600;700&family=Manrope:wght@400..800&family=Noto+Sans+KR:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1796699986">
+    <link rel="stylesheet" href="styles.css?v=1796700186">
     <!-- 공통 틀 -->
-    <script src="js/main.js?v=1796699986" defer></script>
-    <script src="js/animalese-data.js?v=1796699986" defer></script>
-    <script src="js/chapters.js?v=1796699986" defer></script>
-    <script src="js/sound.js?v=1796699986" defer></script>
-    <script src="js/intro.js?v=1796699986" defer></script>
+    <script src="js/main.js?v=1796700186" defer></script>
+    <script src="js/animalese-data.js?v=1796700186" defer></script>
+    <script src="js/chapters.js?v=1796700186" defer></script>
+    <script src="js/sound.js?v=1796700186" defer></script>
+    <script src="js/intro.js?v=1796700186" defer></script>
     <!-- 정거장별 비주얼 -->
-    <script src="js/talk.js?v=1796699986" defer></script>
-    <script src="js/station3.js?v=1796699986" defer></script>
-    <script src="js/station6.js?v=1796699986" defer></script>
-    <script src="js/station1.js?v=1796699986" defer></script>
-    <script src="js/chapter-race.js?v=1796699986" defer></script>
-    <script src="js/chapter-screens.js?v=1796699986" defer></script>
+    <script src="js/talk.js?v=1796700186" defer></script>
+    <script src="js/station3.js?v=1796700186" defer></script>
+    <script src="js/station6.js?v=1796700186" defer></script>
+    <script src="js/station1.js?v=1796700186" defer></script>
+    <script src="js/chapter-race.js?v=1796700186" defer></script>
+    <script src="js/chapter-screens.js?v=1796700186" defer></script>
 </head>
 <body class="intro-open">
 
@@ -28,17 +28,17 @@
 <section id="intro">
     <div class="intro-stage">
         <!-- 테스트: 문 뒤 배경 (rootfolder/testback.svg, 너비 2134라 test.svg와 같이 맞춤). 원래: rootfolder/intro/door_platform.svg -->
-        <img class="intro-layer" src="rootfolder/testback.svg?v=1796699986" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
+        <img class="intro-layer" src="rootfolder/testback.svg?v=1796700186" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
         <img class="intro-layer intro-door intro-door-left" src="rootfolder/intro/door_left.svg" alt="">
         <img class="intro-layer intro-door intro-door-right" src="rootfolder/intro/door_right.svg" alt="">
         <!-- 테스트: 새 차체 그림 (rootfolder/test.svg, 너비 2134라 양쪽 17씩 넘치게 가운데 맞춤). 되돌리려면 아래 줄을 지우고 주석 속 원래 줄을 살리기
-             원래: <img class="intro-layer" src="rootfolder/intro/door_car.svg?v=1796699986" alt=""> -->
-        <img class="intro-layer" src="rootfolder/test.svg?v=1796699986" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
+             원래: <img class="intro-layer" src="rootfolder/intro/door_car.svg?v=1796700186" alt=""> -->
+        <img class="intro-layer" src="rootfolder/test.svg?v=1796700186" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
         <div class="intro-grain" aria-hidden="true"></div>   <!-- 종이 질감 (styles.css .intro-grain) -->
         <button id="start-btn" type="button">START</button>
         <!-- 맨 마지막(문이 다시 열린 뒤): 처음부터 다시 보기 — START 자리 (문 사이 가운데) -->
         <button class="arrow" id="intro-replay" aria-label="Replay from the start">
-            <img src="rootfolder/replay.svg?v=1796699986" alt="">
+            <img src="rootfolder/replay.svg?v=1796700186" alt="">
         </button>
     </div>
 
@@ -1517,34 +1517,30 @@
                             <div class="talk talk-jake">
                                 <!-- 캐릭터 그림을 직접 넣음 (원본 rootfolder/Jake.svg, 입은 지운 버전) + 입은 코드로 그림 -->
                                 <svg class="talk-char" role="img" aria-label="Jake" style="aspect-ratio: 438 / 370" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 438 370">
-  <!-- Generator: Adobe Illustrator 31.0.0, SVG Export Plug-In . SVG Version: 2.1.5 Build 84)  -->
+  
   <defs>
     <style>
-      .Jake-st0, .Jake-st1, .Jake-st2, .Jake-st3, .Jake-st4, .Jake-st5, .Jake-st6, .Jake-st7, .Jake-st8 {
+      .Jake-st0, .Jake-st1, .Jake-st2, .Jake-st3, .Jake-st4, .Jake-st5, .Jake-st6, .Jake-st7 {
         fill: none;
       }
 
-      .Jake-st9 {
-        mask: url(#Jake-mask);
-      }
-
-      .Jake-st10, .Jake-st1, .Jake-st11, .Jake-st12, .Jake-st6, .Jake-st7, .Jake-st8 {
+      .Jake-st8, .Jake-st1, .Jake-st9, .Jake-st10, .Jake-st4, .Jake-st5, .Jake-st6 {
         stroke-width: .75px;
       }
 
-      .Jake-st10, .Jake-st11, .Jake-st5, .Jake-st12, .Jake-st6, .Jake-st7, .Jake-st8 {
+      .Jake-st8, .Jake-st9, .Jake-st3, .Jake-st10, .Jake-st4, .Jake-st5, .Jake-st6 {
         stroke-miterlimit: 10;
       }
 
-      .Jake-st10, .Jake-st11, .Jake-st6 {
+      .Jake-st8, .Jake-st9, .Jake-st4 {
         stroke: #2d241b;
       }
 
-      .Jake-st10, .Jake-st13 {
+      .Jake-st8, .Jake-st11 {
         fill: #efd1ca;
       }
 
-      .Jake-st14 {
+      .Jake-st12 {
         fill: #2d241b;
       }
 
@@ -1553,170 +1549,116 @@
         stroke-linejoin: round;
       }
 
-      .Jake-st1, .Jake-st8 {
+      .Jake-st1, .Jake-st6 {
         stroke: #42210b;
       }
 
-      .Jake-st2, .Jake-st3 {
-        stroke-width: 2px;
-      }
-
-      .Jake-st2, .Jake-st5 {
-        stroke: #000;
-      }
-
-      .Jake-st15 {
+      .Jake-st13 {
         mix-blend-mode: multiply;
         opacity: .35;
       }
 
-      .Jake-st11, .Jake-st16, .Jake-st12 {
+      .Jake-st9, .Jake-st14, .Jake-st10 {
         fill: #ffeeea;
       }
 
-      .Jake-st17 {
+      .Jake-st15 {
         isolation: isolate;
       }
 
-      .Jake-st18 {
-        mask: url(#Jake-mask-2);
+      .Jake-st2 {
+        stroke-width: 2px;
       }
 
-      .Jake-st19 {
-        mask: url(#Jake-mask-3);
-      }
-
-      .Jake-st20 {
-        mask: url(#Jake-mask-1);
-      }
-
-      .Jake-st3, .Jake-st4, .Jake-st7 {
+      .Jake-st2, .Jake-st5 {
         stroke: #ffeedf;
       }
 
-      .Jake-st21 {
-        fill: #fff;
-      }
-
-      .Jake-st22 {
+      .Jake-st16 {
         fill: #e0af86;
       }
 
-      .Jake-st12 {
+      .Jake-st3, .Jake-st7 {
+        stroke: #000;
+      }
+
+      .Jake-st10 {
         stroke: #edca83;
       }
 
-      .Jake-st23 {
+      .Jake-st17 {
         fill: #d4dfdc;
       }
 
-      .Jake-st24 {
+      .Jake-st18 {
         clip-path: url(#Jake-clippath);
       }
     </style>
     <clipPath id="Jake-clippath">
       <rect class="Jake-st0" width="438" height="370"/>
     </clipPath>
-    <mask id="Jake-mask" x="156.38" y="147.17" width="128.32" height="73.41" maskUnits="userSpaceOnUse">
-      <g id="Jake-mask0_202_18167">
-        <g id="Jake-Group_4">
-          <g id="Jake-Group_5">
-            <rect id="Jake-Rectangle" class="Jake-st0" x="156.38" y="147.17" width="128.32" height="73.41"/>
-          </g>
-        </g>
-      </g>
-    </mask>
-    <mask id="Jake-mask-1" x="121.28" y="-2.94" width="183.16" height="184.08" maskUnits="userSpaceOnUse">
-      <g id="Jake-mask1_202_18167">
-        <g id="Jake-Group_10">
-          <g id="Jake-Group_11">
-            <rect id="Jake-Rectangle_2" class="Jake-st4" x="121.78" y="-2.44" width="182.16" height="183.08"/>
-          </g>
-        </g>
-      </g>
-    </mask>
-    <mask id="Jake-mask-2" x="123.15" y="-.59" width="179.43" height="179.26" maskUnits="userSpaceOnUse">
-      <g id="Jake-stroke1_202_18167">
-        <path id="Jake-stroke0_202_181671" data-name="stroke0_202_18167" class="Jake-st21" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
-      </g>
-    </mask>
-    <mask id="Jake-mask-3" x="-1" y="199.98" width="440" height="171.02" maskUnits="userSpaceOnUse">
-      <g id="Jake-stroke2_202_18167">
-        <path class="Jake-st21" d="M104.08,200.98h229.84c57.44,0,104.08,46.59,104.08,103.98v65.04H0v-65.04C0,247.57,46.64,200.98,104.08,200.98Z"/>
-      </g>
-    </mask>
   </defs>
-  <g class="Jake-st17">
-    <g id="Jake-Layer_1">
-      <g class="Jake-st24">
+  <g class="Jake-st15">
+    <g id="Jake-Layer_11" data-name="Layer_1">
+      <g class="Jake-st18">
         <g id="Jake-Frame">
           <g id="Jake-Group">
             <g id="Jake-Isolation_Mode">
               <g id="Jake-Group_2">
                 <g id="Jake-Group_3">
-                  <path id="Jake-Vector" class="Jake-st13" d="M281.57,150.13h-121.88v67.59h121.88V150.13Z"/>
-                  <path id="Jake-Vector_2" class="Jake-st6" d="M159.69,150.13h121.88v67.59h-121.88V150.13Z"/>
+                  <path id="Jake-Vector" class="Jake-st11" d="M281.57,150.13h-121.88v67.59h121.88V150.13Z"/>
+                  <path id="Jake-Vector_2" class="Jake-st4" d="M159.69,150.13h121.88v67.59h-121.88V150.13Z"/>
                 </g>
                 <g id="Jake-Mask_group">
-                  <g class="Jake-st9">
-                    <g id="Jake-Group_6">
-                      <g id="Jake-Group_7" class="Jake-st15">
-                        <path id="Jake-Vector_3" class="Jake-st16" d="M281.57,150.13h-121.88v67.59h121.88V150.13Z"/>
-                        <path id="Jake-Vector_4" class="Jake-st12" d="M281.57,150.13h-121.88v67.59h121.88V150.13Z"/>
-                      </g>
+                  <g id="Jake-Group_6">
+                    <g id="Jake-Group_7" class="Jake-st13">
+                      <path id="Jake-Vector_3" class="Jake-st14" d="M281.57,150.13h-121.88v67.59h121.88V150.13Z"/>
+                      <path id="Jake-Vector_4" class="Jake-st10" d="M281.57,150.13h-121.88v67.59h121.88V150.13Z"/>
                     </g>
                   </g>
                 </g>
               </g>
-              <path id="Jake-Vector_5" class="Jake-st10" d="M129.11,113.8h-14.1c-10.35,0-18.75-8.39-18.75-18.73v-6.26c0-10.33,8.4-18.72,18.75-18.72h14.1V113.8Z"/>
-              <path id="Jake-Vector_6" class="Jake-st10" d="M296.62,70.09h14.1c10.35,0,18.75,8.39,18.75,18.72v6.26c0,10.34-8.4,18.73-18.75,18.73h-14.1V70.09Z"/>
+              <path id="Jake-Vector_5" class="Jake-st8" d="M129.11,113.8h-14.1c-10.35,0-18.75-8.39-18.75-18.73v-6.26c0-10.33,8.4-18.72,18.75-18.72h14.1V113.8Z"/>
+              <path id="Jake-Vector_6" class="Jake-st8" d="M296.62,70.09h14.1c10.35,0,18.75,8.39,18.75,18.72v6.26c0,10.34-8.4,18.73-18.75,18.73h-14.1V70.09Z"/>
               <g id="Jake-Group_8">
                 <g id="Jake-Group_9">
-                  <path id="Jake-Vector_7" class="Jake-st16" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
-                  <path id="Jake-Vector_8" class="Jake-st11" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
+                  <path id="Jake-Vector_7" class="Jake-st14" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
+                  <path id="Jake-Vector_8" class="Jake-st9" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
                 </g>
                 <g id="Jake-Mask_group_x5F_2">
-                  <g class="Jake-st20">
-                    <g id="Jake-Group_12">
-                      <g id="Jake-Group_13" class="Jake-st15">
-                        <g id="Jake-Vector_9">
-                          <path id="Jake-stroke0_202_18167" class="Jake-st22" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
-                          <g class="Jake-st18">
-                            <path class="Jake-st3" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
-                          </g>
-                        </g>
-                        <path id="Jake-Vector_10" class="Jake-st7" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
+                  <g id="Jake-Group_12">
+                    <g id="Jake-Group_13" class="Jake-st13">
+                      <g id="Jake-Vector_9">
+                        <path id="Jake-stroke0_202_18167" class="Jake-st16" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
+                        <path class="Jake-st2" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
                       </g>
+                      <path id="Jake-Vector_10" class="Jake-st5" d="M192.22,177.67h41.29c37.59,0,68.07-30.45,68.07-68.01V31.57c0-17.21-13.97-31.16-31.19-31.16h-115.05c-17.22,0-31.19,13.95-31.19,31.16v78.09C124.15,147.22,154.63,177.67,192.22,177.67Z"/>
                     </g>
                   </g>
                 </g>
               </g>
-              <path id="Jake-Vector_11" class="Jake-st14" d="M124.15,59.26h13.29V26.63l145.83-.67v33.3h18.31v-29.36s-.6-29.49-29.52-29.49h-118.4s-29.51,1.59-29.51,29.49V59.26Z"/>
-              <path id="Jake-Vector_12" class="Jake-st14" d="M167.23,54.94l18.6-1.79c1.83-.17,3.17-1.8,3-3.63-.18-1.83-1.81-3.17-3.64-2.99l-18.6,1.79c-1.83.17-3.18,1.8-3,3.63C163.77,53.78,165.39,55.12,167.23,54.94Z"/>
-              <path id="Jake-Vector_13" class="Jake-st14" d="M224.43,55.34l18.6-1.79c1.84-.17,3.18-1.8,3-3.63-.18-1.83-1.8-3.17-3.63-2.99l-18.61,1.78c-1.83.18-3.17,1.81-3,3.64C220.97,54.18,222.6,55.52,224.43,55.34Z"/>
+              <path id="Jake-Vector_11" class="Jake-st12" d="M124.15,59.26h13.29V26.63l145.83-.67v33.3h18.31v-29.36s-.6-29.49-29.52-29.49h-118.4s-29.51,1.59-29.51,29.49v29.36H124.15Z"/>
+              <path id="Jake-Vector_12" class="Jake-st12" d="M167.23,54.94l18.6-1.79c1.83-.17,3.17-1.8,3-3.63-.18-1.83-1.81-3.17-3.64-2.99l-18.6,1.79c-1.83.17-3.18,1.8-3,3.63C163.77,53.78,165.39,55.12,167.23,54.94Z"/>
+              <path id="Jake-Vector_13" class="Jake-st12" d="M224.43,55.34l18.6-1.79c1.84-.17,3.18-1.8,3-3.63s-1.8-3.17-3.63-2.99l-18.61,1.78c-1.83.18-3.17,1.81-3,3.64C220.97,54.18,222.6,55.52,224.43,55.34Z"/>
               <g id="Jake-Vector_14">
-                <path class="Jake-st23" d="M104.08,200.98h229.84c57.44,0,104.08,46.59,104.08,103.98v65.04H0v-65.04C0,247.57,46.64,200.98,104.08,200.98Z"/>
-                <g class="Jake-st19">
-                  <path class="Jake-st2" d="M104.08,200.98h229.84c57.44,0,104.08,46.59,104.08,103.98v65.04H0v-65.04C0,247.57,46.64,200.98,104.08,200.98Z"/>
-                </g>
+                <path class="Jake-st17" d="M104.08,200.98h229.84c57.44,0,104.08,46.59,104.08,103.98v65.04H0v-65.04C0,247.57,46.64,200.98,104.08,200.98Z"/>
+                <path class="Jake-st7" d="M104.08,200.98h229.84c57.44,0,104.08,46.59,104.08,103.98v65.04H0v-65.04C0,247.57,46.64,200.98,104.08,200.98Z"/>
               </g>
-              <path id="Jake-Vector_15" class="Jake-st8" d="M124.15,91.94h-14.86"/>
-              <path id="Jake-Vector_16" class="Jake-st8" d="M316.98,91.94h-15.4"/>
+              <path id="Jake-Vector_15" class="Jake-st6" d="M124.15,91.94h-14.86"/>
+              <path id="Jake-Vector_16" class="Jake-st6" d="M316.98,91.94h-15.4"/>
               <path id="Jake-Vector_18" class="Jake-st1" d="M283.28,61.71h18.3l-19.06,5.94h19.06"/>
-              <path id="Jake-Vector_19" class="Jake-st6" d="M343.35,300.71v69.29"/>
-              <path id="Jake-Vector_20" class="Jake-st6" d="M79.68,292.29v77.71"/>
-              <path id="Jake-Vector_21" class="Jake-st6" d="M281.57,200.98l-9.53,50.52-56.2-50.52-51.79,50.52-4.36-50.52"/>
-              <path id="Jake-Vector_22" class="Jake-st14" d="M234.2,82.37c2.55,0,4.62-4.03,4.62-8.99s-2.07-8.99-4.62-8.99-4.61,4.03-4.61,8.99S231.65,82.37,234.2,82.37Z"/>
-              <path id="Jake-Vector_23" class="Jake-st14" d="M174.27,81.92c2.55,0,4.61-4.02,4.61-8.99s-2.06-8.99-4.61-8.99-4.62,4.03-4.62,8.99S171.72,81.92,174.27,81.92Z"/>
-              <path id="Jake-Vector_24" class="Jake-st5" d="M196.5,78.01s-13.89,31.07,5.56,23.35"/>
+              <path id="Jake-Vector_19" class="Jake-st4" d="M343.35,300.71v69.29"/>
+              <path id="Jake-Vector_20" class="Jake-st4" d="M79.68,292.29v77.71"/>
+              <path id="Jake-Vector_21" class="Jake-st4" d="M281.57,200.98l-9.53,50.52-56.2-50.52-51.79,50.52-4.36-50.52"/>
+              <path id="Jake-Vector_22" class="Jake-st12" d="M234.2,82.37c2.55,0,4.62-4.03,4.62-8.99s-2.07-8.99-4.62-8.99-4.61,4.03-4.61,8.99S231.65,82.37,234.2,82.37Z"/>
+              <path id="Jake-Vector_23" class="Jake-st12" d="M174.27,81.92c2.55,0,4.61-4.02,4.61-8.99s-2.06-8.99-4.61-8.99-4.62,4.03-4.62,8.99S171.72,81.92,174.27,81.92Z"/>
+              <path id="Jake-Vector_24" class="Jake-st3" d="M196.5,78.01s-13.89,31.07,5.56,23.35"/>
             </g>
           </g>
         </g>
       </g>
     </g>
   </g>
-
-  <!-- 코드로 그린 입 (원래 그림의 입과 같은 위치 · 모양). js/talk.js가 말할 때 세로로 벌림 -->
   <g class="talk-mouth">
     <rect x="194.19" y="115.79" width="15.93" height="18.83" rx="6.12" fill="#EF7F7F" stroke="#42210B" stroke-width="0.75" vector-effect="non-scaling-stroke"/>
   </g>
@@ -1887,7 +1829,7 @@
 
         <!-- ===== 틀 이미지 (맨 위에 덮음, 클릭은 통과) ===== -->
         <!-- 잠깐 테스트: 새 틀 (rootfolder/frame_nnew.png에서 가장자리 테두리 선만 지운 frame_nnew_clean.png). 원래: rootfolder/mta_back.png -->
-        <img class="frame-img" src="rootfolder/frame_nnew_clean.png?v=1796699986" alt="">
+        <img class="frame-img" src="rootfolder/frame_nnew_clean.png?v=1796700186" alt="">
 
         <!-- ===== LED 전광판 글자 (이미지의 검은 칸 위) ===== -->
         <header class="led-sign">
