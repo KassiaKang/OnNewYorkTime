@@ -75,6 +75,24 @@ function render(t){
 const hint=$('hint'),sec=$('race'),arL=$('arL'),arR=$('arR');
 arR.addEventListener('click',()=>{if(shown<72.7)return;const nx=sec.nextElementSibling;if(nx)nx.scrollIntoView({behavior:'smooth'});else scrollTo({top:sec.offsetTop+sec.offsetHeight,behavior:'smooth'});sec.dispatchEvent(new CustomEvent('race:next',{bubbles:true}))});let shown=0,target=0,last=null,ready=false,drawn=null;
 function progress(){return (window.chapterP&&window.chapterP.race)||0}
+/* ===== 끝 장면: 승강장 네 사람이 방방 뛰면서 게임 캐릭터 같은 높은 목소리로 툴툴 (rootfolder/sound/crowd_tiny.mp3, 7초 반복)
+   승강장이 보이는 동안만 반복, 나가면 서서히 꺼짐 ===== */
+const CROWD_VOL=.6, FADE=.5;
+let crowdA=null,crowdOn=false,crowdFade=null;
+function crowdStart(){
+ if(!crowdA){crowdA=new Audio('rootfolder/sound/crowd_tiny.mp3');crowdA.loop=true}
+ clearInterval(crowdFade);crowdA.volume=0;crowdA.currentTime=0;crowdA.play().catch(()=>{});
+ crowdFade=setInterval(()=>{crowdA.volume=Math.min(CROWD_VOL,crowdA.volume+CROWD_VOL/(FADE*20));if(crowdA.volume>=CROWD_VOL)clearInterval(crowdFade)},50);
+}
+function crowdStop(){
+ if(!crowdA)return;clearInterval(crowdFade);
+ crowdFade=setInterval(()=>{crowdA.volume=Math.max(0,crowdA.volume-CROWD_VOL/(FADE*20));if(crowdA.volume<=0){clearInterval(crowdFade);crowdA.pause()}},50);
+}
+function crowdCheck(){
+ const here=typeof stations!=='undefined'&&stations[station]&&stations[station].id==='station-2'&&!document.body.classList.contains('intro-open');
+ const on=ready&&here&&shown>=40;
+ if(on!==crowdOn){crowdOn=on;on?crowdStart():crowdStop()}
+}
 function frame(ts){
  const p=progress();
  const textOut=sm((p-.04)/.05);
@@ -87,6 +105,7 @@ function frame(ts){
  const dt=last===null?0:Math.min(.1,(ts-last)/1000);last=ts;
  shown+=(target-shown)*Math.min(1,dt*7);if(Math.abs(target-shown)<.002)shown=target;
  if(ready&&shown!==drawn){render(shown);drawn=shown}   /* 바뀐 게 없으면 다시 안 그림 (렉 줄이기) */
+ crowdCheck();
  requestAnimationFrame(frame)}
 (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{for(const g of [$('capA'),$('capR')])g.dataset.k='';ready=true;drawn=null});
 requestAnimationFrame(frame);
