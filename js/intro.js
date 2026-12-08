@@ -47,6 +47,7 @@
             setTimeout(() => {
                 intro.classList.add('finished');             // 마지막: START 없이 문만 열림 (styles.css)
                 intro.classList.remove('ending', 'closing'); // 문 열림
+                window.sfx?.doorsOpen();                     // 문 열리는 소리 (js/sound.js)
                 window.goToStart?.();                        // 창문 화면은 Station 1로 되돌려 둠
                 busy = false;
             }, FADE_MS);

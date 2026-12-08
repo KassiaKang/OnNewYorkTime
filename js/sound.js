@@ -75,6 +75,22 @@
         o.connect(g).connect(c.destination); o.start(hit); o.stop(hit + 0.3);
     }
 
+    // 마지막(결론 글 뒤) 문이 다시 열릴 때: 띵동 차임 + 문 열리며 "쉬익" (닫힐 때와 반대로 높아짐, "턱"은 없음)
+    function doorsOpen() {
+        if (!live()) return;
+        const c = ac(); c.resume();
+        const t = c.currentTime + 0.02;
+        const chime = new Audio(CHIME_FILE);
+        chime.volume = Math.min(1, CHIME_VOL * VOLUME / 0.6);
+        chime.play().catch(() => {
+            const HI = 659, LO = 523;
+            [[0, HI], [0.5, LO]].forEach(([dt, f], k) => bell(t + dt, f, k === 1 ? 1.3 : 0.85, 0.32));
+        });
+        const slide = noise(t + 0.1, CLOSE_MS / 1000, { freq: 600, q: 0.7, gain: 0.12, attack: 0.1 });
+        slide.frequency.setValueAtTime(600, t + 0.1);
+        slide.frequency.exponentialRampToValueAtTime(1800, t + 0.1 + CLOSE_MS / 1000);
+    }
+
     // 출발: 바퀴 "덜컹덜컹"이 점점 빨라짐 + 밑에 깔리는 진동
     const DEPART_S = 2.8;   // 출발 소리 길이 (초)
     function depart() {
@@ -244,5 +260,5 @@
             noise(t + dt, 0.08, { type: 'bandpass', freq: 240 + k * 15, q: 1.4, gain: 0.6 * v, attack: 0.004 }));
     }
 
-    window.sfx = { doors, depart, ambientStart, ambientStop, announce, blip, trainGo };
+    window.sfx = { doors, doorsOpen, depart, ambientStart, ambientStop, announce, blip, trainGo };
 }
