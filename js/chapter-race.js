@@ -90,7 +90,10 @@ function crowdStop(){
 }
 function crowdCheck(){
  const here=typeof stations!=='undefined'&&stations[station]&&stations[station].id==='station-2'&&!document.body.classList.contains('intro-open');
- const on=ready&&here&&shown>=40;
+ // 기차가 역에 다 도착한 뒤(장면 시간 RE=69.5초, 수리 열차 멈춤)에만 — 그리고 승강장 사람들이 창문 안에 보일 때
+ let seen=false;
+ if(ready&&here&&shown>=RE-.3){const r=$('c0').getBoundingClientRect(),w=sec.getBoundingClientRect();seen=r.width>0&&r.left<w.right-r.width&&r.right>w.left}
+ const on=seen;
  if(on!==crowdOn){crowdOn=on;on?crowdStart():crowdStop()}
 }
 function frame(ts){
