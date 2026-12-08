@@ -1106,41 +1106,16 @@ body.finale .finale-led .led-title { animation: finale-blink .7s steps(1) 1.5s i
 .screens-copy[data-city="delay"] p { max-width: 92%; }
 .screens-copy p { text-wrap: pretty; }
 
-/* 시작 화면 START 밑 안내: 스크롤 · 화살표로 넘겨 보기 — 문 사이 칸 안에 들어가는 작은 안내판 (마우스 아이콘은 .hint-mouse 재사용) */
-.start-hint {
-    position: absolute;
-    left: calc((924 - 17 + 144.5) / 2100 * 100%);   /* START 가운데 */
-    top: calc(770 / 1117 * 100%);
-    transform: translateX(-50%);
+/* 소개 글 위 안내: 스크롤 또는 → 버튼으로 넘기기 ('Scroll to continue'와 같은 회색 글 + 마우스 아이콘, 화살표는 주황 동그라미 버튼) */
+.intro-text .story-hint {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: .35cqw;
-    padding: .7cqw 1.2cqw;
-    background: #F6F1E6;
-    border: .1cqw solid #2b2b2b;
-    border-radius: .5cqw;
-    white-space: nowrap;
-    font-family: "Manrope", sans-serif;
-    font-size: .95cqw;
+    gap: .55em;
+    margin-bottom: 1.8em;
     font-weight: 600;
-    line-height: 1.2;
-    color: #3d3a36;
-    transition: opacity .5s ease 1s;
+    letter-spacing: .03em;
+    color: #8C8C8C;
 }
-.start-hint-row { display: flex; align-items: center; gap: .5cqw; }
-.start-hint .hint-mouse { width: .9cqw; height: 1.35cqw; }
-.start-hint .hint-keys { display: inline-flex; gap: .25cqw; }
-.start-hint kbd {
-    display: inline-grid;
-    place-items: center;
-    min-width: 1.45cqw;
-    height: 1.45cqw;
-    border: .1cqw solid currentColor;
-    border-radius: .3cqw;
-    font-family: inherit;
-    font-size: .85cqw;
-    line-height: 1;
-}
-#intro.closing .start-hint { opacity: 0; transition: opacity .3s; }
-#intro.finished .start-hint { display: none; }
+.story-hint .hint-mouse { width: .95em; height: 1.45em; border-width: .12em; border-radius: .55em; }
+.story-hint .hint-mouse::after { top: .2em; width: .13em; height: .28em; margin-left: -.065em; }
+.story-hint img { width: 1.7em; height: 1.7em; display: block; }

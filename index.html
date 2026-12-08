@@ -7,20 +7,20 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Doto:wght@400..900&family=Inter:wght@500;600;700&family=Manrope:wght@400..800&family=Noto+Sans+KR:wght@500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=1796696913">
+    <link rel="stylesheet" href="styles.css?v=1796697501">
     <!-- 공통 틀 -->
-    <script src="js/main.js?v=1796696913" defer></script>
-    <script src="js/animalese-data.js?v=1796696913" defer></script>
-    <script src="js/chapters.js?v=1796696913" defer></script>
-    <script src="js/sound.js?v=1796696913" defer></script>
-    <script src="js/intro.js?v=1796696913" defer></script>
+    <script src="js/main.js?v=1796697501" defer></script>
+    <script src="js/animalese-data.js?v=1796697501" defer></script>
+    <script src="js/chapters.js?v=1796697501" defer></script>
+    <script src="js/sound.js?v=1796697501" defer></script>
+    <script src="js/intro.js?v=1796697501" defer></script>
     <!-- 정거장별 비주얼 -->
-    <script src="js/talk.js?v=1796696913" defer></script>
-    <script src="js/station3.js?v=1796696913" defer></script>
-    <script src="js/station6.js?v=1796696913" defer></script>
-    <script src="js/station1.js?v=1796696913" defer></script>
-    <script src="js/chapter-race.js?v=1796696913" defer></script>
-    <script src="js/chapter-screens.js?v=1796696913" defer></script>
+    <script src="js/talk.js?v=1796697501" defer></script>
+    <script src="js/station3.js?v=1796697501" defer></script>
+    <script src="js/station6.js?v=1796697501" defer></script>
+    <script src="js/station1.js?v=1796697501" defer></script>
+    <script src="js/chapter-race.js?v=1796697501" defer></script>
+    <script src="js/chapter-screens.js?v=1796697501" defer></script>
 </head>
 <body class="intro-open">
 
@@ -28,25 +28,25 @@
 <section id="intro">
     <div class="intro-stage">
         <!-- 테스트: 문 뒤 배경 (rootfolder/testback.svg, 너비 2134라 test.svg와 같이 맞춤). 원래: rootfolder/intro/door_platform.svg -->
-        <img class="intro-layer" src="rootfolder/testback.svg?v=1796696913" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
+        <img class="intro-layer" src="rootfolder/testback.svg?v=1796697501" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
         <img class="intro-layer intro-door intro-door-left" src="rootfolder/intro/door_left.svg" alt="">
         <img class="intro-layer intro-door intro-door-right" src="rootfolder/intro/door_right.svg" alt="">
         <!-- 테스트: 새 차체 그림 (rootfolder/test.svg, 너비 2134라 양쪽 17씩 넘치게 가운데 맞춤). 되돌리려면 아래 줄을 지우고 주석 속 원래 줄을 살리기
-             원래: <img class="intro-layer" src="rootfolder/intro/door_car.svg?v=1796696913" alt=""> -->
-        <img class="intro-layer" src="rootfolder/test.svg?v=1796696913" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
+             원래: <img class="intro-layer" src="rootfolder/intro/door_car.svg?v=1796697501" alt=""> -->
+        <img class="intro-layer" src="rootfolder/test.svg?v=1796697501" alt="" style="left: calc(-17 / 2100 * 100%); width: calc(2134 / 2100 * 100%);">
         <div class="intro-grain" aria-hidden="true"></div>   <!-- 종이 질감 (styles.css .intro-grain) -->
         <button id="start-btn" type="button">START</button>
-        <!-- START 밑 안내: 스크롤 또는 화살표로 넘겨 보는 이야기 (styles.css .start-hint) -->
-        <p class="start-hint"><span class="start-hint-row"><span class="hint-mouse" aria-hidden="true"></span>Scroll or press <span class="hint-keys" aria-hidden="true"><kbd>←</kbd><kbd>→</kbd></span></span><span>to move through the story</span></p>
         <!-- 맨 마지막(문이 다시 열린 뒤): 처음부터 다시 보기 — START 자리 (문 사이 가운데) -->
         <button class="arrow" id="intro-replay" aria-label="Replay from the start">
-            <img src="rootfolder/replay.svg?v=1796696913" alt="">
+            <img src="rootfolder/replay.svg?v=1796697501" alt="">
         </button>
     </div>
 
     <!-- 문 닫히면 바로: 배경 흐려짐 + 소개 글 -->
     <div class="intro-wash"></div>
     <div class="intro-text">
+        <!-- 넘기는 방법 안내: 소개 글 위에, 창문 화면의 'Scroll to continue'와 같은 스타일 (화살표는 주황 동그라미 버튼 그림) -->
+        <p class="story-hint" aria-label="Scroll or press the arrow button to continue"><span class="hint-mouse" aria-hidden="true"></span>Scroll or press<img src="rootfolder/arrow.png" alt="" aria-hidden="true">to continue</p>
         <p>New York is a city that never sleeps, where everything moves fast and everyone is constantly on the move. Public transportation plays an important role in keeping this busy city connected, serving locals and visitors alike. At the heart of this network is the MTA’s subway system.</p>
         <p>As three international students from South Korea, we found certain aspects of the New York subway unfamiliar, particularly the unpredictability of train delays. A three minute wait could turn into ten, and trains would sometimes skip our stops without much explanation. What felt unusual to us seemed to be part of an ordinary commute for many New Yorkers.</p>
         <p>Driven by this curiosity, we explore New York’s subway system from an outsider’s perspective to better understand why these disruptions occur and how they affect the everyday lives of New Yorkers.</p>
@@ -1883,7 +1883,7 @@
 
         <!-- ===== 틀 이미지 (맨 위에 덮음, 클릭은 통과) ===== -->
         <!-- 잠깐 테스트: 새 틀 (rootfolder/frame_nnew.png에서 가장자리 테두리 선만 지운 frame_nnew_clean.png). 원래: rootfolder/mta_back.png -->
-        <img class="frame-img" src="rootfolder/frame_nnew_clean.png?v=1796696913" alt="">
+        <img class="frame-img" src="rootfolder/frame_nnew_clean.png?v=1796697501" alt="">
 
         <!-- ===== LED 전광판 글자 (이미지의 검은 칸 위) ===== -->
         <header class="led-sign">
